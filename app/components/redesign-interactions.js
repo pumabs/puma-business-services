@@ -25,6 +25,8 @@ function mountContactBurst(listen) {
 }
 
 function mountHome(listen) {
+  mountContactBurst(listen);
+
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
   const hero = document.querySelector(".hero");
   const dash = document.querySelector("#dash");
@@ -125,14 +127,6 @@ function mountHome(listen) {
   return () => cancelAnimationFrame(frame);
 }
 
-function mountAbout(listen) {
-  const contactPanel = document.querySelector(".contact-options");
-  listen(contactPanel, "pointerenter", (event) => {
-    if (event.pointerType === "mouse" && matchMedia("(hover:hover)").matches)
-      contactPanel.open = true;
-  });
-}
-
 function mountServices(listen) {
   function openLinkedService() {
     const service = document.getElementById(location.hash.slice(1));
@@ -172,7 +166,7 @@ function mountUpdates(listen) {
 
 const pages = {
   home: mountHome,
-  about: mountAbout,
+  about: mountContactBurst,
   services: mountServices,
   testimonials: mountContactBurst,
   updates: mountUpdates,

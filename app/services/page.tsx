@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ContactBurst from "../components/ContactBurst";
 import RedesignInteractions from "../components/RedesignInteractions";
 
 export const metadata: Metadata = {
@@ -389,81 +390,7 @@ export default function Page() {
                 be able to support.
               </p>
             </div>
-            <details className="contact-burst">
-              <summary>
-                <span className="burst-trigger">
-                  <span className="burst-mark" aria-hidden="true"></span>
-                  <span>Contact Puma</span>
-                </span>
-                <span className="burst-toggle" aria-hidden="true"></span>
-              </summary>
-              <ul role="list" aria-label="Contact options">
-                <li>
-                  <a href="mailto:daniel@puma-bs.co.uk">
-                    <span className="channel-badge" aria-hidden="true">
-                      @
-                    </span>
-                    <span>Email</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="tel:07356015027">
-                    <span className="channel-badge" aria-hidden="true">
-                      ☎
-                    </span>
-                    <span>Phone</span>
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://wa.me/447356015027"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <span className="channel-badge" aria-hidden="true">
-                      WA
-                    </span>
-                    <span>WhatsApp</span>
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://www.facebook.com/profile.php?id=61578176484448&amp;locale=en_GB"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <span className="channel-badge" aria-hidden="true">
-                      f
-                    </span>
-                    <span>Facebook</span>
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://www.linkedin.com/company/puma-business-services-ltd/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <span className="channel-badge" aria-hidden="true">
-                      in
-                    </span>
-                    <span>LinkedIn</span>
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://www.instagram.com/_puma_bs/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <span className="channel-badge" aria-hidden="true">
-                      IG
-                    </span>
-                    <span>Instagram</span>
-                  </a>
-                </li>
-              </ul>
-            </details>
+            <ContactBurst />
           </div>
         </section>
         <RedesignInteractions page="services" />

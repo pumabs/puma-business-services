@@ -2623,3 +2623,24 @@ html:has(.puma-redesign) {
 .puma-redesign .homepage .testimonial blockquote footer {
   margin-block: 0.65rem;
 }
+
+.puma-redesign .homepage .contact.section {
+  padding-block: clamp(1.75rem, 3.6vw, 3.2rem);
+}
+.puma-redesign .homepage .contact .split {
+  align-items: center;
+  gap: clamp(1.25rem, 4vw, 3.5rem);
+}
+.puma-redesign .homepage .contact h2 {
+  font-size: clamp(2rem, 3.55vw, 3.75rem);
+}
+.puma-redesign .homepage .contact .eyebrow {
+  margin-bottom: 0.75rem;
+}
+.puma-redesign .homepage .contact .lede {
+  margin-top: 0.8rem;
+}
+.puma-redesign .homepage .contact .contact-burst {
+  color: white;
+  border: 1px solid #dcd0e855;
+}

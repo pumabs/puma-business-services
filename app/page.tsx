@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { CSSProperties } from "react";
+import ContactBurst from "./components/ContactBurst";
 import RedesignInteractions from "./components/RedesignInteractions";
 
 export const metadata: Metadata = {
@@ -8,41 +9,10 @@ export const metadata: Metadata = {
     "Accountancy, tax, bookkeeping, payroll, management reporting and practical business support for businesses and individuals in Buxton and beyond.",
 };
 
-const showEmailNotice = true;
-
 export default function Page() {
   return (
     <div className="puma-redesign">
       <div id="main-content" className="homepage" tabIndex={-1}>
-        {showEmailNotice && (
-          <section
-            className="bg-brand-lilac border-b border-brand-purple-soft"
-            aria-label="Temporary email issues"
-          >
-            <div className="max-w-7xl mx-auto px-6 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-              <div className="text-brand-purple-dark">
-                <p className="font-bold text-sm sm:text-base">
-                  Temporary Email Issues
-                </p>
-                <p className="text-sm mt-1">
-                  We are currently experiencing issues with our email system.
-                  Please contact us via WhatsApp on 07356 015027 in the
-                  meantime. We apologise for any inconvenience.
-                </p>
-              </div>
-
-              <a
-                href="https://wa.me/447356015027"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="shrink-0 inline-flex items-center justify-center bg-brand-purple text-white hover:bg-brand-purple-dark transition-colors px-5 py-3 rounded-full font-semibold text-sm"
-              >
-                Message us on WhatsApp
-              </a>
-            </div>
-          </section>
-        )}
-
         <section className="hero" id="home">
           <div className="wrap">
             <div>
@@ -526,17 +496,7 @@ export default function Page() {
                 an initial conversation about how Puma could help.
               </p>
             </div>
-            <div className="contact-card">
-              <h3>Get in touch</h3>
-              <p>
-                daniel@puma-bs.co.uk
-                <br />
-                07356 015027
-              </p>
-              <a className="button" href="/contact">
-                Contact Puma
-              </a>
-            </div>
+            <ContactBurst />
           </div>
         </section>
         <RedesignInteractions page="home" />
