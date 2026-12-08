@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import "./redesign.css";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import CookieConsent from "./components/CookieConsent";
@@ -79,7 +80,7 @@ export const metadata: Metadata = {
       "Accountancy, tax, bookkeeping, payroll, management reporting and practical business support in Buxton, Derbyshire and beyond.",
   },
 
-  robots: {
+  robots: process.env.VERCEL_ENV !== "production" ? { index: false, follow: false } : {
     index: true,
     follow: true,
     googleBot: {
@@ -157,6 +158,7 @@ export default function RootLayout({
           }}
         />
 
+        <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:z-[110] focus:bg-white focus:p-3">Skip to content</a>
         <Header />
 
         <main className="flex-1">

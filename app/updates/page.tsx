@@ -1,6 +1,6 @@
-import Link from "next/link";
 import type { Metadata } from "next";
-import UpdatesCarousel from "./UpdatesCarousel";
+import Image from "next/image";
+import RedesignInteractions from "../components/RedesignInteractions";
 
 export const metadata: Metadata = {
   title: "Latest from Puma | Puma Business Services",
@@ -8,220 +8,354 @@ export const metadata: Metadata = {
     "Latest news, business updates, community involvement and sponsorship stories from Puma Business Services.",
 };
 
-export default function UpdatesPage() {
+export default function Page() {
   return (
-    <div>
-      {/* HERO */}
-      <section className="relative overflow-hidden bg-brand-purple-dark text-white">
-        <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-brand-purple opacity-30" />
-        <div className="absolute -bottom-28 left-1/3 h-72 w-72 rounded-full bg-brand-purple-mid opacity-15 blur-3xl" />
-
-        <div className="relative mx-auto max-w-7xl px-6 py-16 lg:py-20">
-          <div className="max-w-3xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-brand-purple-soft sm:text-sm">
-              Updates
-            </p>
-
-            <h1 className="mt-4 text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
-              Latest from
-              <span className="block text-brand-purple-soft">Puma.</span>
+    <div className="puma-redesign">
+      <div id="main-content" className="updates-page" tabIndex={-1}>
+        <header className="page-head">
+          <div className="wrap">
+            <p className="eyebrow">Latest updates</p>
+            <h1>
+              Latest from <em>Puma.</em>
             </h1>
-
-            <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/70 sm:text-lg">
+            <p className="lede">
               Business updates, community involvement, sponsorship news and
               useful insights from Puma Business Services.
             </p>
           </div>
-        </div>
-      </section>
-
-      {/* INTRO */}
-      <section className="bg-brand-cream">
-        <div className="mx-auto max-w-7xl px-6 py-16 lg:py-20">
-          <div className="grid items-start gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
-            <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand-purple sm:text-sm">
-                Puma Updates
-              </p>
-
-              <h2 className="mt-3 text-3xl font-bold leading-tight text-brand-purple-dark sm:text-4xl">
-                More than just accounting updates.
-              </h2>
-            </div>
-
-            <div className="space-y-5 text-base leading-relaxed text-brand-slate sm:text-lg">
+        </header>
+        <section className="page-section">
+          <div className="wrap">
+            <p className="eyebrow">Puma Updates</p>
+            <h2>More than just accounting updates.</h2>
+            <div className="page-content">
               <p>
-                This is where we share what&apos;s happening at Puma Business
+                This is where we share what&#x27;s happening at Puma Business
                 Services, from business developments and useful financial
                 insights to local sponsorships and community involvement.
               </p>
-
               <p>
-                We&apos;ll also use this space to share some of the work going
+                We&#x27;ll also use this space to share some of the work going
                 on behind the scenes and the things we think may be useful or
                 interesting to the businesses we work with.
               </p>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* LATEST UPDATES */}
-      <section className="overflow-hidden bg-white">
-        <div className="mx-auto max-w-7xl px-6 py-16 lg:py-20">
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand-purple sm:text-sm">
-              Latest
-            </p>
-
-            <h2 className="mt-3 text-3xl font-bold text-brand-purple-dark sm:text-4xl">
-              Latest updates.
-            </h2>
-          </div>
-
-          <UpdatesCarousel />
-        </div>
-      </section>
-
-      {/* WHAT WE SHARE */}
-      <section className="bg-brand-lilac">
-        <div className="mx-auto max-w-7xl px-6 py-16 lg:py-20">
-          <div className="mx-auto max-w-3xl text-center">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand-purple sm:text-sm">
-              What You&apos;ll Find Here
-            </p>
-
-            <h2 className="mt-3 text-3xl font-bold text-brand-purple-dark sm:text-4xl">
-              News, insights and life at Puma.
-            </h2>
-          </div>
-
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {[
-              [
-                "Business",
-                "Updates from Puma and developments in the services we provide.",
-              ],
-              [
-                "Insights",
-                "Practical financial and accounting topics that may be useful to business owners.",
-              ],
-              [
-                "Community",
-                "Local involvement and the businesses, organisations and people we support.",
-              ],
-              [
-                "Sponsorship",
-                "Updates from Puma sponsorships and the difference that support is helping to make.",
-              ],
-            ].map(([title, text]) => (
-              <div
-                key={title}
-                className="rounded-2xl bg-white p-7 shadow-sm"
-              >
-                <div
-                  aria-hidden="true"
-                  className="h-10 w-10 rounded-2xl bg-brand-purple-soft"
-                />
-
-                <h3 className="mt-6 text-xl font-bold text-brand-purple-dark">
-                  {title}
-                </h3>
-
-                <p className="mt-3 text-sm leading-relaxed text-brand-slate">
-                  {text}
-                </p>
+        </section>
+        <section className="page-section">
+          <div className="wrap">
+            <div className="news-heading">
+              <div>
+                <p className="eyebrow">Latest</p>
+                <h2>Latest updates.</h2>
               </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* SOCIAL */}
-      <section className="bg-white">
-        <div className="mx-auto max-w-7xl px-6 py-16 lg:py-20">
-          <div className="grid items-center gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
-            <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand-purple sm:text-sm">
-                Follow Puma
-              </p>
-
-              <h2 className="mt-3 text-3xl font-bold leading-tight text-brand-purple-dark sm:text-4xl">
-                Keep up with Puma on social media.
-              </h2>
+              <div className="news-controls" aria-label="Update navigation">
+                <button
+                  id="news-newer"
+                  type="button"
+                  aria-label="View newer updates"
+                  aria-controls="news-track"
+                  disabled={true}
+                >
+                  ‹
+                </button>
+                <button
+                  id="news-older"
+                  type="button"
+                  aria-label="View older updates"
+                  aria-controls="news-track"
+                >
+                  ›
+                </button>
+              </div>
             </div>
-
-            <div>
-              <p className="text-base leading-relaxed text-brand-slate sm:text-lg">
+            <div
+              className="news-grid"
+              id="news-track"
+              role="region"
+              aria-label="Latest updates slider"
+              tabIndex={0}
+            >
+              <article className="news-card">
+                <div className="news-image">
+                  <Image
+                    src="/peak-precision-sponsorship.jpg"
+                    width={640}
+                    height={400}
+                    sizes="(max-width: 760px) 90vw, 480px"
+                    alt="Puma Business Services sponsoring Peak Precision Football"
+                  />
+                </div>
+                <div className="news-content">
+                  <div className="news-meta">
+                    <span>Sponsorship</span>
+                    <time dateTime="2026-09-14">14 September 2026</time>
+                  </div>
+                  <h3>Supporting Peak Precision Football</h3>
+                  <p>
+                    Puma Business Services is proud to support Peak Precision
+                    Football with the sponsorship of new training equipment.
+                  </p>
+                  <p>
+                    It&#x27;s great to support a local business that we already
+                    work closely with and to play a small part in helping them
+                    continue to grow.
+                  </p>
+                  <a
+                    className="text-link"
+                    href="https://www.facebook.com/permalink.php?story_fbid=pfbid02zeRrxzQAJkPko3eo8z1rhkZsdfxUgdKc86DVwZU154j8KDfZcG4U5rQ1kkWS8HBql&amp;id=61578176484448&amp;locale=en_GB"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View on Facebook
+                  </a>
+                </div>
+              </article>
+              <article className="news-card">
+                <div className="news-image news-brand">
+                  <div>
+                    <span className="news-brand-mark">
+                      <Image
+                        src="/puma-icon.png"
+                        width={256}
+                        height={256}
+                        sizes="94px"
+                        alt=""
+                      />
+                    </span>
+                    <p>Puma Business Services</p>
+                    <strong>
+                      Accountancy · Tax · Reporting · Business Support
+                    </strong>
+                  </div>
+                </div>
+                <div className="news-content">
+                  <div className="news-meta">
+                    <span>Business</span>
+                    <time dateTime="2026-09-01">1 September 2026</time>
+                  </div>
+                  <h3>Puma Business Services is now online!</h3>
+                  <p>
+                    We&#x27;re pleased to launch the new Puma Business Services
+                    website, bringing together our accountancy, tax, management
+                    reporting and practical business support services in one
+                    place.
+                  </p>
+                  <p>
+                    The new website also explains more about our approach to
+                    working with businesses throughout the year, rather than
+                    simply looking backwards once the year-end has passed.
+                  </p>
+                  <a
+                    className="text-link"
+                    href="https://www.linkedin.com/posts/puma-business-services-ltd_puma-business-services-accountancy-business-activity-7500470518781808642-lPOd?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAABaP47cBB7z4AzqzhJpkp5U2NI2MQp1hMdY"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View on LinkedIn
+                  </a>
+                </div>
+              </article>
+              <article className="news-card">
+                <div className="news-image">
+                  <Image
+                    src="/school-community-support.jpg"
+                    width={640}
+                    height={400}
+                    sizes="(max-width: 760px) 90vw, 480px"
+                    alt="Puma Business Services supporting a local school fundraising event"
+                  />
+                </div>
+                <div className="news-content">
+                  <div className="news-meta">
+                    <span>Community</span>
+                    <time dateTime="2026-06-25">25 June 2026</time>
+                  </div>
+                  <h3>Supporting one of our local schools</h3>
+                  <p>
+                    Puma Business Services was pleased to support a local school
+                    fundraising event, alongside other local businesses who
+                    kindly contributed prizes and donations.
+                  </p>
+                  <p>
+                    It&#x27;s always great to be able to support organisations
+                    in our local community.
+                  </p>
+                  <a
+                    className="text-link"
+                    href="https://www.facebook.com/permalink.php?story_fbid=pfbid07PBFkM8HmN6yNNKTLXL8tBxEJUoFLAuhab4QD62QKoXQU9VyYQZBoRpULAKcG91Al&amp;id=61578176484448&amp;locale=en_GB"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View on Facebook
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+        <section className="page-section">
+          <div className="wrap">
+            <p className="eyebrow">What You&#x27;ll Find Here</p>
+            <h2>News, insights and life at Puma.</h2>
+            <ul className="principles editorial-principles" role="list">
+              <li className="principle-card">
+                <h3>Business</h3>
+                <p>
+                  Updates from Puma and developments in the services we provide.
+                </p>
+              </li>
+              <li className="principle-card">
+                <h3>Insights</h3>
+                <p>
+                  Practical financial and accounting topics that may be useful
+                  to business owners.
+                </p>
+              </li>
+              <li className="principle-card">
+                <h3>Community</h3>
+                <p>
+                  Local involvement and the businesses, organisations and people
+                  we support.
+                </p>
+              </li>
+              <li className="principle-card">
+                <h3>Sponsorship</h3>
+                <p>
+                  Updates from Puma sponsorships and the difference that support
+                  is helping to make.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section className="page-section">
+          <div className="wrap">
+            <p className="eyebrow">Follow Puma</p>
+            <h2>Keep up with Puma on social media.</h2>
+            <div className="page-content">
+              <p>
                 Follow Puma Business Services on LinkedIn, Facebook and
                 Instagram for the latest business, community and company
                 updates.
               </p>
-
-              <div className="mt-6 flex flex-wrap gap-3">
+              <nav className="editorial-socials" aria-label="Social media">
+                <a
+                  href="https://www.facebook.com/profile.php?id=61578176484448&amp;locale=en_GB"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Facebook
+                </a>
                 <a
                   href="https://www.linkedin.com/company/puma-business-services-ltd/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center rounded-full bg-brand-purple px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-purple-mid focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-purple"
                 >
-                  Follow on LinkedIn
+                  LinkedIn
                 </a>
-
-                <a
-                  href="https://www.facebook.com/profile.php?id=61578176484448&locale=en_GB"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center rounded-full border border-brand-purple-soft px-6 py-3 text-sm font-semibold text-brand-purple-dark transition-colors hover:bg-brand-lilac focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-purple"
-                >
-                  Follow on Facebook
-                </a>
-
                 <a
                   href="https://www.instagram.com/_puma_bs/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center rounded-full border border-brand-purple-soft px-6 py-3 text-sm font-semibold text-brand-purple-dark transition-colors hover:bg-brand-lilac focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-purple"
                 >
-                  Follow on Instagram
+                  Instagram
                 </a>
+              </nav>
+            </div>
+          </div>
+        </section>
+        <section className="page-section burst-section">
+          <div className="wrap approach-layout">
+            <div>
+              <p className="eyebrow">Let&#x27;s Talk</p>
+              <h2>Looking for more from your accountant?</h2>
+              <div className="page-content">
+                <p>
+                  If you&#x27;d like to find out more about Puma and how we
+                  could support your business, get in touch for a conversation.
+                </p>
               </div>
             </div>
+            <details className="contact-burst">
+              <summary>
+                <span className="burst-trigger">
+                  <span className="burst-mark" aria-hidden="true"></span>
+                  <span>Contact Puma</span>
+                </span>
+                <span className="burst-toggle" aria-hidden="true"></span>
+              </summary>
+              <ul role="list" aria-label="Contact options">
+                <li>
+                  <a href="mailto:daniel@puma-bs.co.uk">
+                    <span className="channel-badge" aria-hidden="true">
+                      @
+                    </span>
+                    <span>Email</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="tel:07356015027">
+                    <span className="channel-badge" aria-hidden="true">
+                      ☎
+                    </span>
+                    <span>Phone</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://wa.me/447356015027"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span className="channel-badge" aria-hidden="true">
+                      WA
+                    </span>
+                    <span>WhatsApp</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.facebook.com/profile.php?id=61578176484448&amp;locale=en_GB"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span className="channel-badge" aria-hidden="true">
+                      f
+                    </span>
+                    <span>Facebook</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.linkedin.com/company/puma-business-services-ltd/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span className="channel-badge" aria-hidden="true">
+                      in
+                    </span>
+                    <span>LinkedIn</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.instagram.com/_puma_bs/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span className="channel-badge" aria-hidden="true">
+                      IG
+                    </span>
+                    <span>Instagram</span>
+                  </a>
+                </li>
+              </ul>
+            </details>
           </div>
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section className="bg-white pb-16 lg:pb-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <div className="relative overflow-hidden rounded-[2rem] bg-brand-purple px-7 py-12 text-white sm:px-10 sm:py-14">
-            <div className="absolute -bottom-20 -right-16 h-64 w-64 rounded-full bg-brand-purple-soft/20" />
-            <div className="absolute -left-20 -top-24 h-60 w-60 rounded-full bg-brand-purple-dark/20" />
-
-            <div className="relative max-w-3xl">
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand-purple-soft sm:text-sm">
-                Let&apos;s Talk
-              </p>
-
-              <h2 className="mt-3 text-3xl font-bold leading-tight sm:text-4xl">
-                Looking for more from your accountant?
-              </h2>
-
-              <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/75 sm:text-lg">
-                If you&apos;d like to find out more about Puma and how we could
-                support your business, get in touch for a conversation.
-              </p>
-
-              <Link
-                href="/contact"
-                className="mt-6 inline-block rounded-full bg-white px-6 py-3 text-sm font-semibold text-brand-purple-dark transition-colors hover:bg-brand-purple-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-              >
-                Get in Touch
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
+        </section>
+        <RedesignInteractions page="updates" />
+      </div>
     </div>
   );
 }
