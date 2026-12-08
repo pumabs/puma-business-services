@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import ContactBurst from "../components/ContactBurst";
 import RedesignInteractions from "../components/RedesignInteractions";
 
 export const metadata: Metadata = {
@@ -324,53 +325,7 @@ export default function Page() {
                 </p>
               </div>
             </div>
-            <details className="contact-options">
-              <summary>Contact Puma</summary>
-              <ul role="list" aria-label="Contact options">
-                <li>
-                  <a href="mailto:daniel@puma-bs.co.uk">Email</a>
-                </li>
-                <li>
-                  <a href="tel:07356015027">Phone</a>
-                </li>
-                <li>
-                  <a
-                    href="https://wa.me/447356015027"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    WhatsApp
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://www.facebook.com/profile.php?id=61578176484448&amp;locale=en_GB"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Facebook
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://www.linkedin.com/company/puma-business-services-ltd/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    LinkedIn
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://www.instagram.com/_puma_bs/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Instagram
-                  </a>
-                </li>
-              </ul>
-            </details>
+            <ContactBurst />
           </div>
         </section>
         <RedesignInteractions page="about" />
