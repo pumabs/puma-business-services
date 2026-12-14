@@ -27,6 +27,36 @@ export default function Page() {
         <section className="page-section testimonial-feature">
           <div className="wrap approach-layout">
             <div>
+              <p className="eyebrow">Client feedback</p>
+              <h2>More confidence. Better understanding. Support for growth.</h2>
+              <p>
+                Supporting both a new and an existing business, from day-to-day
+                bookkeeping questions and deadlines to financial advice and
+                planning for growth.
+              </p>
+            </div>
+            <figure className="testimonial-quote">
+              <blockquote>
+                <p>
+                  Dan is just fantastic, and I’d highly recommend Puma Business Services for any new or existing businesses. For someone starting out with very little experience in running a business and bookkeeping, I couldn’t ask for better support, and definitely couldn’t have done it without Dan.
+                </p>
+                <p>
+                  He’s been on hand for my day to day questions while getting set up, and finding my way around what running a business actually entails (one brand new one, and one existing) whilst making sure I’m not missing deadlines.
+                </p>
+                <p>
+                  Dan has given us professional advice on our business finances and growth moving forward, and we feel much more informed on our businesses now as a whole. For both businesses, we feel a lot more confident and informed going into the new year. Having more awareness is helping us be more organised and proactive in our next steps growing the businesses, and we can’t thank Dan enough.
+                </p>
+              </blockquote>
+              <figcaption>
+                <strong>Ashleigh Jacqeline</strong>
+                <span>Facebook recommendation · December 2026</span>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+        <section className="page-section testimonial-feature">
+          <div className="wrap approach-layout">
+            <div>
               <p className="eyebrow">Peak Precision Football</p>
               <h2>Clear advice. Reliable support. Easy to work with.</h2>
               <p>
