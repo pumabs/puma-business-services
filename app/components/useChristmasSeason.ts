@@ -14,7 +14,7 @@ export function useChristmasSeason(animated = false) {
 
     function sync() {
       window.clearTimeout(timer);
-      const remaining = snowEnds - Date.now();
+      const remaining = seasonEnds - Date.now();
       setActive(remaining > 0 && (!animated || !reducedMotion.matches));
 
       if (remaining > 0 && (!animated || !reducedMotion.matches)) {
