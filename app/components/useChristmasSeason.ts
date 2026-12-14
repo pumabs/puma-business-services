@@ -2,8 +2,16 @@
 
 import { useEffect, useState } from "react";
 
-// January is on GMT in the UK. Keep the effect through all of 6 January.
-const seasonEnds = Date.UTC(2027, 0, 7);
+// The UK is on GMT at both boundaries, so UTC matches midnight in the UK.
+function christmasWindow(now: number) {
+  const year = new Date(now).getUTCFullYear();
+  const starts = Date.UTC(year, 11, 1);
+  const ends = Date.UTC(year, 0, 7);
+
+  if (now < ends) return { inSeason: true, nextChange: ends };
+  if (now < starts) return { inSeason: false, nextChange: starts };
+  return { inSeason: true, nextChange: Date.UTC(year + 1, 0, 7) };
+}
 
 export function useChristmasSeason(animated = false) {
   const [active, setActive] = useState(false);
@@ -14,11 +22,13 @@ export function useChristmasSeason(animated = false) {
 
     function sync() {
       window.clearTimeout(timer);
-      const remaining = seasonEnds - Date.now();
-      setActive(remaining > 0 && (!animated || !reducedMotion.matches));
+      const now = Date.now();
+      const { inSeason, nextChange } = christmasWindow(now);
+      const motionAllowed = !animated || !reducedMotion.matches;
 
-      if (remaining > 0 && (!animated || !reducedMotion.matches)) {
-        timer = window.setTimeout(sync, Math.min(remaining, 86_400_000));
+      setActive(inSeason && motionAllowed);
+      if (motionAllowed) {
+        timer = window.setTimeout(sync, Math.min(nextChange - now, 86_400_000));
       }
     }
 
