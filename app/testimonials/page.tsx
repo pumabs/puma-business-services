@@ -48,8 +48,8 @@ export default function Page() {
                 </p>
               </blockquote>
               <figcaption>
-                <strong>Ashleigh Jacqeline</strong>
-                <span>Facebook recommendation · December 2026</span>
+                <strong>Ashleigh</strong>
+                <span>Multiple business owner · Facebook recommendation</span>
               </figcaption>
             </figure>
           </div>
