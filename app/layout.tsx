@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import "./redesign.css";
+import SeasonalSnow from "./components/SeasonalSnow";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import CookieConsent from "./components/CookieConsent";
@@ -166,6 +167,7 @@ export default function RootLayout({
         </main>
 
         <Footer />
+        <SeasonalSnow />
         <CookieConsent />
       </body>
     </html>

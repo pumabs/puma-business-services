@@ -67,3 +67,53 @@ body {
   background: var(--brand-purple);
   color: white;
 }
+
+.seasonal-snow {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  overflow: hidden;
+  pointer-events: none;
+  container-type: size;
+}
+
+.seasonal-snow--hero {
+  position: absolute;
+  z-index: 0;
+}
+
+.puma-redesign .hero > .wrap {
+  position: relative;
+  z-index: 1;
+}
+
+.seasonal-snow > span {
+  position: absolute;
+  top: -6px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 2px #8e759f;
+  animation: seasonal-snowfall linear infinite;
+}
+
+@keyframes seasonal-snowfall {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(var(--snow-drift), calc(100cqh + 8px), 0); }
+}
+
+@media (max-width: 600px) {
+  .seasonal-snow > span:nth-child(n + 9) {
+    display: none;
+  }
+
+  .seasonal-snow--hero > span:nth-child(-n + 11) {
+    display: block;
+  }
+}
+
+@media (prefers-reduced-motion: reduce), print {
+  .seasonal-snow {
+    display: none;
+  }
+}

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { CSSProperties } from "react";
+import SeasonalSnow from "./components/SeasonalSnow";
 import ContactBurst from "./components/ContactBurst";
 import RedesignInteractions from "./components/RedesignInteractions";
 
@@ -14,6 +15,7 @@ export default function Page() {
     <div className="puma-redesign">
       <div id="main-content" className="homepage" tabIndex={-1}>
         <section className="hero" id="home">
+          <SeasonalSnow hero />
           <div className="wrap">
             <div>
               <p className="eyebrow">
