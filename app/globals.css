@@ -114,3 +114,70 @@ body {
     display: none;
   }
 }
+
+.christmas-lights {
+  position: absolute;
+  inset: 0 0 auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  height: 17px;
+  border-top: 2px solid #56405c;
+  pointer-events: none;
+}
+
+.christmas-lights i {
+  --bulb: #c32243;
+  position: relative;
+  width: 7px;
+  height: 10px;
+  margin-top: 3px;
+  border-radius: 45% 45% 55% 55%;
+  background: var(--bulb);
+  box-shadow: inset 1px 1px 2px #fff9, 0 1px 5px var(--bulb);
+}
+
+.christmas-lights i::before {
+  position: absolute;
+  top: -4px;
+  left: 2px;
+  width: 3px;
+  height: 5px;
+  background: #56405c;
+  content: "";
+}
+
+.christmas-lights i:nth-child(4n + 2) { --bulb: #aa6700; }
+.christmas-lights i:nth-child(4n + 3) { --bulb: #21845b; }
+.christmas-lights i:nth-child(4n + 4) { --bulb: #7b4a98; }
+.christmas-lights i:nth-child(odd) { transform: rotate(-12deg); }
+.christmas-lights i:nth-child(even) { transform: rotate(12deg); }
+
+.christmas-hat {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+  filter: drop-shadow(0 1px 1px #24152f50);
+}
+
+.christmas-hat--logo {
+  width: 16%;
+  left: 1%;
+  top: -2%;
+  transform: rotate(-13deg);
+}
+
+.christmas-hat--dashboard {
+  width: clamp(36px, 11%, 58px);
+  right: 3%;
+  top: 0;
+  transform: translateY(-63%) rotate(14deg);
+}
+
+@media (max-width: 640px) {
+  .christmas-lights i:nth-child(n + 17) { display: none; }
+}
+
+@media print {
+  .christmas-lights, .christmas-hat { display: none; }
+}

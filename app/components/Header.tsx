@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import ChristmasDecoration from "./ChristmasDecoration";
 import Link from "next/link";
 import Image from "next/image";
 import { Menu, X } from "lucide-react";
@@ -18,13 +19,14 @@ const navLinks = [
 
   return (
     <header className="sticky top-0 z-50 bg-white border-b border-brand-purple-soft/40">
+      <ChristmasDecoration variant="lights" />
       <div className="max-w-7xl mx-auto px-6">
         <div className="flex items-center justify-between min-h-[92px]">
 
           {/* Logo */}
           <Link
             href="/"
-            className="flex items-center"
+            className="relative flex items-center"
             onClick={() => setIsOpen(false)}
           >
             <Image
@@ -35,6 +37,7 @@ const navLinks = [
               priority
               className="w-[210px] sm:w-[240px] h-auto"
             />
+            <ChristmasDecoration variant="logo" />
           </Link>
 
           {/* Desktop nav */}

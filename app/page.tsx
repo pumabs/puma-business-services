@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { CSSProperties } from "react";
+import ChristmasDecoration from "./components/ChristmasDecoration";
 import SeasonalSnow from "./components/SeasonalSnow";
 import ContactBurst from "./components/ContactBurst";
 import RedesignInteractions from "./components/RedesignInteractions";
@@ -46,6 +47,7 @@ export default function Page() {
             <figure className="hero-art">
               <div className="scene" id="scene">
                 <div className="dash" id="dash">
+                  <ChristmasDecoration variant="dashboard" />
                   <div className="dash-header">Business performance</div>
                   <div className="metric">
                     <div>
