@@ -35,6 +35,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+  url: `${baseUrl}/knowledge-hub`, changeFrequency: "monthly", priority: 0.8,
+},
+{ url: `${baseUrl}/knowledge-hub/electric-company-car-2027`, changeFrequency: "monthly", priority: 0.7 },
+{
   url: `${baseUrl}/updates`,
   lastModified: new Date(),
   changeFrequency: "weekly",

@@ -1,0 +1,127 @@
+.pumaEV *{box-sizing:border-box}
+.pumaEV{margin:0;--p:#24152f;--l:#dcd0e8;--r:#e83d45;color:var(--p);font:17px/1.65 var(--font-geist-sans),Arial;background:#f8f5fa}
+.pumaEV a{color:inherit;text-underline-offset:4px}
+.pumaEV a:hover{color:#924bc0}
+.pumaEV .evflex, .pumaEV .bar, .pumaEV .row{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.pumaEV .wrap{width:min(1220px,88%);margin:auto}
+.pumaEV button, .pumaEV .btn{font:600 14px var(--font-geist-sans),Arial}
+.pumaEV .btn{text-decoration:none}
+.pumaEV .btn{display:inline-block;padding:14px 25px;border-radius:32px;background:#5c2d78;color:white}
+.pumaEV .btn:hover{background:#713a92;color:white}
+.pumaEV button{cursor:pointer}
+.pumaEV .white{background:white}
+.pumaEV .hero{background:radial-gradient(ellipse at 80% 50%,#442953,transparent 55%),var(--p);color:#f8f5fa}
+.pumaEV .hero .evflex{padding:68px 0 76px}
+.pumaEV .lead{width:54%}
+.pumaEV .tag{font:bold 12px var(--font-geist-sans),Arial;letter-spacing:1.65px;text-transform:uppercase}
+.pumaEV .tag:before{content:'';display:inline-block;width:8px;height:8px;border-radius:100%;background:var(--r);margin-right:11px}
+.pumaEV h1, .pumaEV h2, .pumaEV h3{font:normal  clamp(44px,5.25vw,76px)/1.04 Georgia;letter-spacing:-.053em;margin:22px 0}
+.pumaEV em{color:var(--l)}
+.pumaEV i{color:var(--r)}
+.pumaEV .lead p{max-width:545px;color:#e3d8eb;font-size:18px;margin:24px 0 30px}
+.pumaEV .lead .btn{background:white;color:var(--p);margin-right:18px}
+.pumaEV .lead .btn:hover{background:var(--l)}
+.pumaEV small{font-size:13px;color:var(--l)}
+.pumaEV .ev-art{width:45%;overflow:visible}
+.pumaEV .band{background:var(--l)}
+.pumaEV .bar{padding:28px 0}
+.pumaEV .bar>div{flex:1;padding-left:4%;border-left:1px solid #24152f40}
+.pumaEV .bar>div:first-child{padding:0;border:0}
+.pumaEV .bar b, .pumaEV .row b{font:normal 36px Georgia;letter-spacing:-.045em;display:block}
+.pumaEV .bar span, .pumaEV .row span{font-size:14px}
+.pumaEV .ev-body{display:grid;grid-template-columns:230px minmax(0,730px);gap:8%;justify-content:center;padding:74px 0}
+.pumaEV aside div{position:sticky;top:120px}
+.pumaEV aside a{display:block;font-size:15px;padding:15px 0;border-bottom:1px solid #ddd4e3;text-decoration:none}
+.pumaEV aside .tag{margin-bottom:15px}
+.pumaEV article p{color:#493c52}
+.pumaEV h2{font-size:clamp(34px,3.2vw,46px);line-height:1.11;margin:48px 0 18px}
+.pumaEV article>h2:first-child{margin-top:0}
+.pumaEV section{background:var(--p);color:white;border-radius:20px;padding:34px;margin-top:34px}
+.pumaEV section h2{margin-top:12px;font-size:36px}
+.pumaEV section .evflex{gap:12px;flex-wrap:wrap}
+.pumaEV input{width:100%;accent-color:#cdb2e3;margin:22px 0;cursor:pointer}
+.pumaEV output{font:30px Georgia}
+.pumaEV section button{padding:9px 16px;border:1px solid #a589b5;border-radius:22px;color:white;background:transparent}
+.pumaEV button[aria-pressed=true]{background:#e6dbef;color:var(--p)}
+.pumaEV .row{margin:25px 0 16px;border-top:1px solid #ffffff42;padding-top:22px;align-items:start}
+.pumaEV .row b{font-size:30px}
+.pumaEV .row span{color:var(--l)}
+.pumaEV blockquote{margin:35px 0;padding:24px 28px;background:#eee6f3;border-left:4px solid var(--r);font:22px/1.5 Georgia}
+.pumaEV details{padding:18px 0;border-block:1px solid #d2c6dc}
+.pumaEV summary{cursor:pointer;font-weight:600}
+.pumaEV details a{display:block;margin:10px 0;font-size:15px}
+.pumaEV article .note{font-size:14px;color:#65596d}
+.pumaEV .contact{padding:44px 0}
+.pumaEV .contact h2{margin:0 0 8px}
+.pumaEV .contact .btn{white-space:nowrap}
+.pumaEV section, .pumaEV h2{scroll-margin-top:114px}
+
+@media(max-width:960px){.pumaEV .ev-body{display:block;max-width:720px}
+.pumaEV aside{display:none}
+.pumaEV .bar b{font-size:30px}
+.pumaEV .bar{gap:10px}
+}
+@media(max-width:780px){.pumaEV .hero .evflex, .pumaEV .contact{display:block}
+.pumaEV .hero .evflex{padding:44px 0 22px}
+.pumaEV .lead, .pumaEV .ev-art{width:100%}
+.pumaEV .ev-art{max-width:480px;display:block;margin:16px auto 0}
+.pumaEV .lead p{font-size:16px}
+.pumaEV .lead .btn{margin:0 10px 8px 0;padding:13px 17px}
+.pumaEV .bar{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.pumaEV .bar>div{border:0;padding:0}
+.pumaEV .bar span{font-size:12px}
+.pumaEV .ev-body{padding:44px 0}
+.pumaEV section{padding:22px}
+.pumaEV .row{flex-wrap:wrap;gap:14px}
+.pumaEV .row b{font-size:26px}
+.pumaEV .contact .btn{margin-top:22px}
+.pumaEV .tag{font-size:10px}
+.pumaEV h1{font-size:clamp(39px,9vw,60px)}
+}.pumaEV #versus{margin:16px 0 36px;border:1px solid #d6c7df;background:#efe8f5;border-radius:18px;padding:0}
+.pumaEV #versus summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:23px 26px;list-style:none}
+.pumaEV #versus summary::-webkit-details-marker{display:none}
+.pumaEV #versus summary:after{content:'+';font:28px Georgia;color:white;background:#5c2d78;border-radius:50%;width:36px;text-align:center;line-height:36px;flex:none}
+.pumaEV #versus[open] summary:after{content:'−'}
+.pumaEV #versus strong{display:block;font:normal 26px/1.2 Georgia;letter-spacing:-.03em;margin-top:9px}
+.pumaEV .compare{padding:0 26px 22px;font-size:15px}
+.pumaEV .compare p{margin:0 0 18px}
+.pumaEV .compare hr{border:0;border-top:1px solid #d4c6df;margin:22px 0}
+.pumaEV .compare .evflex{gap:5px;font-weight:600}
+.pumaEV .track{background:#dfd1e9;border-radius:8px;margin:7px 0 15px}
+.pumaEV .track div{height:12px;border-radius:8px;background:#663782}
+.pumaEV .track.petrol div{background:#c43b50}
+.pumaEV .compare a{display:inline;color:#5c2d78}
+.pumaEV .compare .note{margin:0}
+
+@media(max-width:530px){.pumaEV #versus summary{padding:18px}
+.pumaEV #versus strong{font-size:22px}
+.pumaEV .compare{padding:0 18px 18px;font-size:14px}
+.pumaEV .compare .evflex{font-size:13px}
+}
+
+
+.pumaEV .ev-art{height:auto}
+.pumaEV .feature{padding:50px 0}
+.pumaEV .feature p{color:var(--p)}
+.pumaEV .bar b,.pumaEV .row b{font-weight:400}
+.pumaEV .lead em{font-style:italic}
+.pumaEV .hero .tag a:hover{color:white}
+.pumaEV .tag,.pumaEV .btn{letter-spacing:normal}
+.pumaEV .tag{letter-spacing:1.5px}
+.pumaEV .compare .track{overflow:hidden}
+.pumaEV :is(#sources,#versus,#main-content){scroll-margin-top:115px}
+.pumaEV article>p{margin:1em 0}
+.pumaEV .ev-body{align-items:start}
+.pumaEV aside{align-self:stretch}
+.pumaEV section button:hover{border-color:white}
+.pumaEV summary{display:list-item}
+.pumaEV section button{font-size:14px}
+.pumaEV section input{padding:0}
+.pumaEV .ev-body aside a:hover,.pumaEV #sources a:hover{text-decoration:underline}
+.pumaEV #sources a{text-decoration:underline}
+@media(max-width:780px){.pumaEV .feature{display:block}.pumaEV .hero .ev-art{max-height:370px}}
+@media(max-width:390px){.pumaEV .row{gap:12px}.pumaEV section button{padding:8px 12px}.pumaEV .bar b{font-size:26px}}
+.pumaEV .feature .btn{background:#5c2d78;color:white}
+.pumaEV .feature .btn:hover{background:#713a92}
+.pumaEV .lead .btn{line-height:1.4}
+.pumaEV #estimate .evflex>div{display:flex;gap:5px}

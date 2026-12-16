@@ -14,6 +14,7 @@ const navLinks = [
   { href: "/about", label: "About Us" },
   { href: "/services", label: "Services" },
   { href: "/testimonials", label: "Testimonials" },
+  { href: "/knowledge-hub", label: "Knowledge Hub" },
   { href: "/updates", label: "Updates" },
 ];
 
@@ -41,7 +42,7 @@ const navLinks = [
           </Link>
 
           {/* Desktop nav */}
-          <nav className="hidden md:flex items-center gap-8">
+          <nav className="hidden min-[1100px]:flex items-center gap-6 xl:gap-8">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
@@ -63,7 +64,7 @@ const navLinks = [
 
           {/* Mobile menu button */}
           <button
-            className="md:hidden flex items-center justify-center w-11 h-11 rounded-full bg-brand-lilac text-brand-purple-dark"
+            className="min-[1100px]:hidden flex items-center justify-center w-11 h-11 rounded-full bg-brand-lilac text-brand-purple-dark"
             onClick={() => setIsOpen(!isOpen)}
             aria-label="Toggle menu"
           >
@@ -73,7 +74,7 @@ const navLinks = [
 
         {/* Mobile menu */}
         {isOpen && (
-          <nav className="md:hidden border-t border-brand-purple-soft/40 py-5">
+          <nav className="min-[1100px]:hidden border-t border-brand-purple-soft/40 py-5">
             <div className="flex flex-col gap-2">
               {navLinks.map((link) => (
                 <Link

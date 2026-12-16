@@ -66,6 +66,13 @@ export default function Footer() {
               </Link>
 
               <Link
+                href="/knowledge-hub"
+                className="text-white/65 transition-colors hover:text-white"
+              >
+                Knowledge Hub
+              </Link>
+
+              <Link
                 href="/updates"
                 className="text-white/65 transition-colors hover:text-white"
               >
