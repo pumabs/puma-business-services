@@ -51,9 +51,9 @@
 .pumaEV summary{cursor:pointer;font-weight:600}
 .pumaEV details a{display:block;margin:10px 0;font-size:15px}
 .pumaEV article .note{font-size:14px;color:#65596d}
-.pumaEV .contact{padding:44px 0}
+.pumaEV .contact{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:44px 0}
 .pumaEV .contact h2{margin:0 0 8px}
-.pumaEV .contact .btn{white-space:nowrap}
+.pumaEV .contact .btn{display:inline-flex;align-items:center;justify-content:center;flex:none;margin-left:auto;height:44px;padding:0 24px;line-height:20px;white-space:nowrap}
 .pumaEV section, .pumaEV h2{scroll-margin-top:114px}
 
 @media(max-width:960px){.pumaEV .ev-body{display:block;max-width:720px}
@@ -74,7 +74,7 @@
 .pumaEV section{padding:22px}
 .pumaEV .row{flex-wrap:wrap;gap:14px}
 .pumaEV .row b{font-size:26px}
-.pumaEV .contact .btn{margin-top:22px}
+.pumaEV .contact .btn{display:flex;width:fit-content;margin-top:22px}
 .pumaEV .tag{font-size:10px}
 .pumaEV h1{font-size:clamp(39px,9vw,60px)}
 }.pumaEV #versus{margin:16px 0 36px;border:1px solid #d6c7df;background:#efe8f5;border-radius:18px;padding:0}
