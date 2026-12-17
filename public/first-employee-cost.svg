@@ -1,1 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 210"><rect width="480" height="210" fill="#cfb5e0"/><circle cx="240" cy="105" r="100" fill="white" opacity=".28"/><g fill="none" stroke="#30183e" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"><circle cx="206" cy="72" r="36" fill="#ffdbb2"/><path d="M138 166q1-57 68-57t68 57Z" fill="#72448d"/><circle cx="293" cy="121" r="49" fill="white"/><path d="M271 121h44m-22-22v44" stroke-width="10"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 210"><defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#75609d"/><stop offset=".55" stop-color="#ffb6b6"/><stop offset="1" stop-color="#fbe3bc"/></linearGradient>
+<linearGradient id="paint" x2=".08" y2="1"><stop stop-color="#fff"/><stop offset=".43" stop-color="#e9e1f7"/><stop offset=".49" stop-color="#c5b4df"/><stop offset=".88" stop-color="#9375b3"/><stop offset="1" stop-color="#d8cbea"/></linearGradient>
+<linearGradient id="glass" x2=".8" y2=".6"><stop stop-color="#9883b4"/><stop offset="1" stop-color="#271b39"/></linearGradient>
+<linearGradient id="gold"><stop stop-color="#e28c51"/><stop offset=".3" stop-color="#fff0b6"/><stop offset=".7" stop-color="#ffc871"/><stop offset="1" stop-color="#c57141"/></linearGradient>
+<g id="wheel"><circle r="23" fill="#151021"/><circle r="17.5" fill="#3b304e" stroke="#716587"/><circle r="12" stroke="#dbd5eb" stroke-width="7" stroke-dasharray="4 5.425" fill="none"/><circle r="6.5" fill="#9284a9"/><circle r="3.6" fill="#24172f"/></g>
+<g id="pine" fill="#38254e"><path d="M0 0l-8 22h4l-9 17h6l-11 18H18L7 39h6L4 22h4Z"/><rect x="-2" y="53" width="4" height="12"/></g>
+<g id="coin"><rect width="58" height="9" y="-1" fill="url(#gold)"/><ellipse cx="29" cy="8" rx="29" ry="5" fill="url(#gold)"/><ellipse cx="29" rx="29" ry="5" fill="#ffe69c" stroke="#f8b668"/></g>
+</defs>
+<rect width="480" height="210" fill="#392346"/>
+<g fill="none" stroke="#b9a2df" opacity=".32"><circle cx="240" cy="105" r="101"/><ellipse cx="240" cy="105" rx="169" ry="81" transform="rotate(-14 240 105)"/></g>
+<path fill="#ffe3c8" d="M65 48l2 7 7 2-7 2-2 7-2-7-7-2 7-2zm340 78 2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+<circle cx="408" cy="53" r="2" fill="#ff8c96"/><circle cx="89" cy="125" r="2" fill="#eee3ff"/>
+<clipPath id="disc"><circle cx="240" cy="105" r="94"/></clipPath>
+<g clip-path="url(#disc)"><rect width="480" height="210" fill="url(#sky)"/><circle cx="284" cy="60" r="29" fill="#ff706d"/><path d="M120 86L182 48l18 8 18-3 46 27 59-21 40 18v123H120Z" fill="#ad7eaa"/><path d="M116 70l92 23 45-14 18 4 70-27v155H116Z" fill="#77548e"/><path d="M124 89l77 10 56 17 97-38v130H124Z" fill="#513567"/><use href="#pine" x="162" y="57"/><use href="#pine" x="319" y="76"/></g><ellipse cx="239" cy="178" rx="146" ry="9" fill="#21142d"/>
+<g transform="rotate(9 270 101)"><rect x="205" y="36" width="128" height="135" rx="8" fill="#9684ac"/><rect x="205" y="31" width="128" height="135" rx="8" fill="#fff9f0"/><path d="M205 60V39q0-8 8-8h112q8 0 8 8v21Z" fill="#ec495e"/>
+<text x="269" y="51" font-family="Arial" font-weight="bold" font-size="14" letter-spacing="2" text-anchor="middle" fill="white">PAYSLIP</text>
+<text x="271" y="96" font-family="Georgia,serif" font-size="33" text-anchor="middle" fill="#392346">£2,000</text>
+<path d="M220 109h99m-99 11h53m19 0h27m-99 11h64m8 0h27m-99 12h40" stroke="#c1afcf" stroke-width="4" stroke-linecap="round"/></g>
+<g transform="rotate(-10 173 116)">
+<rect x="119" y="52" width="105" height="125" rx="12" fill="#877198"/><rect x="119" y="48" width="105" height="125" rx="12" fill="url(#paint)"/>
+<rect x="155" y="56" width="32" height="7" rx="3" fill="#2c1b39"/><path d="M153 20l15 39h9l15-39" stroke="#24142e" stroke-width="12" fill="none"/><path d="M153 20l15 39h9l15-39" stroke="#b69cd5" stroke-width="7" fill="none"/>
+<circle cx="172" cy="105" r="36" fill="#8967ad"/><clipPath id="photo"><circle cx="172" cy="105" r="36"/></clipPath>
+<g clip-path="url(#photo)"><path d="M143 146q0-26 29-28t30 28" fill="#291937"/><path d="M165 106v13l7 11 8-11v-13" fill="#ce765c"/><path d="M155 90q0-17 18-16t16 17v10q-2 15-17 15t-17-17Z" fill="#ffbf93"/><path d="M154 102q-11-30 14-30 9-7 22 4l5 2-6 20-6-12q-8 6-22 4Z" fill="#2f203e"/><path d="M158 119l7-3 7 12 8-12 7 4-10 22h-11Z" fill="#faf5ff"/><path d="M169 127h6l-1 5 3 10h-10l4-10Z" fill="#ef465a"/><circle cx="165" cy="98" r="1.6"/><circle cx="180" cy="98" r="1.6"/><path d="M168 106q5 4 10-1" fill="none" stroke="#833c3e" stroke-width="1.6"/></g>
+<path stroke="#694d82" stroke-width="5" stroke-linecap="round" d="M143 150h57m-47 10h37"/></g>
+<use href="#coin" x="297" y="168"/><use href="#coin" x="297" y="159"/><use href="#coin" x="297" y="150"/><use href="#coin" x="297" y="141"/><use href="#coin" x="297" y="132"/>
+<circle cx="278" cy="154" r="27" fill="#c77744"/><circle cx="275" cy="152" r="26" fill="url(#gold)" stroke="#ffdf96" stroke-width="2"/><circle cx="275" cy="152" r="21" stroke="#c58749" fill="none" stroke-width="1.5"/><text x="275" y="164" text-anchor="middle" font-family="Georgia" font-weight="bold" font-size="35" fill="#95512c">£</text></svg>
