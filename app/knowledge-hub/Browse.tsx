@@ -130,6 +130,38 @@ const guides=[
     "description": "Trace a sale from invoice to bank deposit and check which retention rules apply.",
     "tool": "Monthly records checklist",
     "image": "business-records-checklist"
+  },
+  {
+    "slug": "when-to-register-for-vat",
+    "topic": "VAT",
+    "title": "When must you register for VAT?",
+    "description": "Test your rolling sales and the next 30 days separately, then check what VAT could mean for a fixed quote.",
+    "tool": "VAT registration checker",
+    "image": "when-to-register-for-vat"
+  },
+  {
+    "slug": "xero-bank-reconciliation",
+    "topic": "Bookkeeping",
+    "title": "Your first bank reconciliation in Xero",
+    "description": "Practise matching one bank payment to two invoices and spot a convincing wrong match.",
+    "tool": "Invoice matching exercise",
+    "image": "xero-bank-reconciliation"
+  },
+  {
+    "slug": "choosing-an-accountant",
+    "topic": "Business basics",
+    "title": "What should you expect from your accountant?",
+    "description": "Compare two annual quotes including payroll and software, then check who handles each deadline.",
+    "tool": "Fee comparison",
+    "image": "choosing-an-accountant"
+  },
+  {
+    "slug": "starting-a-business-buxton-high-peak",
+    "topic": "Business basics",
+    "title": "Starting a business in Buxton and the High Peak",
+    "description": "See how many sales you need in a quiet month and find local start-up support.",
+    "tool": "Seasonal sales planner",
+    "image": "starting-a-business-buxton-high-peak"
   }
 ];
 

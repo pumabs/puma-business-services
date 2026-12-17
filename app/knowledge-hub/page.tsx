@@ -4,7 +4,7 @@ import Browse from "./Browse";
 import "./collection.css";
 export const metadata={
  title:"Knowledge Hub",
- description:"Explore 16 practical Puma guides and interactive tools for hiring, tax, vehicles, record keeping, pricing and cash flow.",
+ description:"Explore 20 Puma guides and tools for small businesses, from VAT registration and Xero to hiring, pricing and starting up in the High Peak.",
  alternates:{canonical:"/knowledge-hub"}
 };
 export default function Hub(){
@@ -12,7 +12,7 @@ export default function Hub(){
  <div className="dark"><div className="wrap hero"><div className="intro">
  <div className="tag">Puma Business Services</div><h1>Knowledge <em>Hub<i>.</i></em></h1>
  <p>Practical guides and interactive calculators to help you plan your tax bill, manage cash flow and make decisions about your business.</p>
- <a className="btn" href="#guides">Explore all 16 guides &nbsp; ↓</a></div>
+ <a className="btn" href="#guides">Explore all 20 guides &nbsp; ↓</a></div>
  <Link className="feature" href="/knowledge-hub/electric-company-car-2027">
  <Image src="/puma-electric-car.svg" alt="" width={560} height={450} unoptimized/>
  <span>Featured &nbsp; · &nbsp; <b>Electric vs petrol company cars &nbsp; →</b></span></Link></div></div>

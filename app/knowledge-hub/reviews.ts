@@ -95,5 +95,29 @@ export const reviews = {
     "next": "2027-01-04",
     "period": "UK business records · December 2026",
     "expiry": null
+  },
+  "when-to-register-for-vat": {
+    "reviewed": "2026-12-17",
+    "next": "2027-01-04",
+    "period": "UK VAT · December 2026",
+    "expiry": null
+  },
+  "xero-bank-reconciliation": {
+    "reviewed": "2026-12-17",
+    "next": "2027-01-04",
+    "period": "Xero · UK bookkeeping",
+    "expiry": null
+  },
+  "choosing-an-accountant": {
+    "reviewed": "2026-12-17",
+    "next": "2027-01-04",
+    "period": "UK accountancy services",
+    "expiry": null
+  },
+  "starting-a-business-buxton-high-peak": {
+    "reviewed": "2026-12-17",
+    "next": "2027-01-04",
+    "period": "Buxton and High Peak · England",
+    "expiry": null
   }
 } as const;
