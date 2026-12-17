@@ -81,3 +81,8 @@
 .pbsHub em{font-style:italic}
 .pbsHub .wrap{padding-inline:0}
 @media(max-width:600px){.pbsHub .filters button{font-size:12px}}
+/* Eight guides */
+.pbsHub .line{flex-wrap:wrap;gap:16px}
+.pbsHub .line h2{white-space:normal}
+.pbsHub .filters{max-width:100%}
+.pbsHub .go{align-items:center}

@@ -1,0 +1,25 @@
+
+.businessGuide .hero .lead h1{font-size:clamp(42px,4.75vw,69px)}
+.businessGuide .hero .sheet{width:42%;padding:32px}
+.businessGuide .sheet .pair b{white-space:nowrap;font-size:clamp(26px,2.6vw,39px)}
+.businessGuide .pair{flex-wrap:wrap;gap:6px}
+.businessGuide .sheet .chart i{background:#f45a65}
+.businessGuide section .fields,.businessGuide .options{display:flex;gap:12px;flex-wrap:wrap}
+.businessGuide section .fields label{flex:1;min-width:175px}
+.businessGuide .options button{margin:0 0 8px;padding:10px 15px}
+.businessGuide .event{display:grid;grid-template-columns:85px 1fr;gap:14px;padding:20px 0;border-top:1px solid #ffffff42}
+.businessGuide .event b{font:24px Georgia;color:#e2c9f4}
+.businessGuide .event strong{font-size:18px}
+.businessGuide .event p{margin:6px 0 0;font-size:15px}
+.businessGuide .event small{color:#ecbfda;letter-spacing:1px;text-transform:uppercase;margin-bottom:4px}
+.businessGuide .day{display:flex;align-items:center;gap:16px;border-bottom:1px solid #ffffff44;padding:18px 0}
+.businessGuide .day b{background:#eee2f8;color:#402252;padding:8px 14px;border-radius:9px;font:30px Georgia}
+.businessGuide .day small{margin:0;color:#eee2f8;display:block}
+.businessGuide .day span{font-weight:600}
+.businessGuide .sheet .foot{font-size:15px}
+.businessGuide .bar span{font-size:14px}
+.businessGuide .bar b{font-size:clamp(26px,2.4vw,36px)}
+.businessGuide .answer b{overflow-wrap:anywhere}
+.businessGuide .pin{font-size:12px}
+@media(max-width:1000px){.businessGuide .hero .sheet{padding:22px}.businessGuide .hero .sheet .pair{display:grid}.businessGuide .hero .lead h1{font-size:42px}.businessGuide .bar span{font-size:13px}}
+@media(max-width:780px){.businessGuide .hero .sheet{width:96%}.businessGuide .hero .lead h1{font-size:clamp(34px,9vw,48px)}.businessGuide .hero .sheet .pair{display:flex}.businessGuide .event{grid-template-columns:1fr;gap:8px}.businessGuide .options button{font-size:13px;padding:9px 12px}.businessGuide .contact h2{font-size:31px}.businessGuide .sheet .pair b{font-size:25px}.businessGuide .day{gap:9px}.businessGuide .bar b{font-size:25px}.businessGuide section .fields label{min-width:100%}.businessGuide .sheet .tag{font-size:10px}}

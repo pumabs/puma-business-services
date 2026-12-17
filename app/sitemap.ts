@@ -42,7 +42,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
 { url: `${baseUrl}/knowledge-hub/profit-versus-cash`, changeFrequency: "monthly", priority: 0.7 },
 { url: `${baseUrl}/knowledge-hub/electric-company-car-2027`, changeFrequency: "monthly", priority: 0.7 },
 {
-  url: `${baseUrl}/updates`,
+  url: `${baseUrl}/knowledge-hub/cis-deductions-for-subcontractors`, changeFrequency: "monthly", priority: 0.7 },
+{ url: `${baseUrl}/knowledge-hub/limited-company-director-expenses`, changeFrequency: "monthly", priority: 0.7 },
+{ url: `${baseUrl}/knowledge-hub/small-business-tax-dates-2027`, changeFrequency: "monthly", priority: 0.7 },
+{ url: `${baseUrl}/knowledge-hub/salary-dividends-2027-28`, changeFrequency: "monthly", priority: 0.7 },
+{ url: `${baseUrl}/updates`,
   lastModified: new Date(),
   changeFrequency: "weekly",
   priority: 0.7,

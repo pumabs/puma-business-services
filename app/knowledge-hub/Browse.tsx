@@ -34,6 +34,38 @@ const guides=[
     "tool": "Company car calculator",
     "slug": "electric-company-car-2027",
     "image": "puma-electric-car"
+  },
+  {
+    "topic": "Construction",
+    "title": "CIS explained. Why did a £1,000 invoice bring in £840?",
+    "description": "Check the deduction on a subcontractor payment and match it to your invoice and statement.",
+    "tool": "CIS payment checker",
+    "slug": "cis-deductions-for-subcontractors",
+    "image": "cis-deductions-for-subcontractors"
+  },
+  {
+    "topic": "Limited companies",
+    "title": "Which expenses can my limited company claim?",
+    "description": "Check the business purpose of a purchase and estimate its cost after Corporation Tax relief.",
+    "tool": "Expense calculator",
+    "slug": "limited-company-director-expenses",
+    "image": "limited-company-director-expenses"
+  },
+  {
+    "topic": "Deadlines",
+    "title": "Your 2027 tax diary for a small business",
+    "description": "Filter key dates for your company, personal tax and payroll. See which payments need an early start.",
+    "tool": "Interactive tax diary",
+    "slug": "small-business-tax-dates-2027",
+    "image": "small-business-tax-dates-2027"
+  },
+  {
+    "topic": "Limited companies",
+    "title": "Salary or dividends in 2027/28?",
+    "description": "Estimate the personal tax on a dividend and see what to include when comparing it with salary.",
+    "tool": "Dividend estimator",
+    "slug": "salary-dividends-2027-28",
+    "image": "salary-dividends-2027-28"
   }
 ];
 
