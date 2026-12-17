@@ -98,6 +98,38 @@ const guides=[
     "description": "Track a company bill paid personally and two withdrawals to see when a repayment becomes a loan.",
     "tool": "Director’s loan tracker",
     "image": "directors-loan-account"
+  },
+  {
+    "slug": "first-employee-cost",
+    "topic": "Employing staff",
+    "title": "What does a £2,000 monthly salary cost an employer?",
+    "description": "Budget for employer National Insurance, pension contributions and the sales needed to cover a hire.",
+    "tool": "Hiring budget calculator",
+    "image": "first-employee-cost"
+  },
+  {
+    "slug": "corporation-tax-marginal-relief",
+    "topic": "Limited companies",
+    "title": "Why can £1,000 more profit mean £265 more tax?",
+    "description": "See how marginal relief changes your Corporation Tax bill as profits grow.",
+    "tool": "Marginal relief calculator",
+    "image": "corporation-tax-marginal-relief"
+  },
+  {
+    "slug": "buying-a-business-van",
+    "topic": "Vehicles",
+    "title": "Buying a business van? Check the whole deal.",
+    "description": "Compare a finance quote with the cash price and check how private use affects the decision.",
+    "tool": "Van finance comparison",
+    "image": "buying-a-business-van"
+  },
+  {
+    "slug": "business-records-checklist",
+    "topic": "Business basics",
+    "title": "Which business records should you keep, and for how long?",
+    "description": "Trace a sale from invoice to bank deposit and check which retention rules apply.",
+    "tool": "Monthly records checklist",
+    "image": "business-records-checklist"
   }
 ];
 

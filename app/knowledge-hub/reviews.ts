@@ -71,5 +71,29 @@ export const reviews = {
     "next": "2027-01-04",
     "period": "December 2026 rules",
     "expiry": null
+  },
+  "first-employee-cost": {
+    "reviewed": "2026-12-17",
+    "next": "2027-01-04",
+    "period": "2026/27 · monthly payroll",
+    "expiry": "2027-04-05"
+  },
+  "corporation-tax-marginal-relief": {
+    "reviewed": "2026-12-17",
+    "next": "2027-01-04",
+    "period": "UK trading companies · December 2026",
+    "expiry": null
+  },
+  "buying-a-business-van": {
+    "reviewed": "2026-12-17",
+    "next": "2027-01-04",
+    "period": "UK company purchase · December 2026",
+    "expiry": null
+  },
+  "business-records-checklist": {
+    "reviewed": "2026-12-17",
+    "next": "2027-01-04",
+    "period": "UK business records · December 2026",
+    "expiry": null
   }
 } as const;
