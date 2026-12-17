@@ -47,5 +47,29 @@ export const reviews = {
     "next": "2027-01-04",
     "period": "2027/28",
     "expiry": "2028-04-05"
+  },
+  "minimum-day-rate": {
+    "reviewed": "2026-12-17",
+    "next": "2027-01-04",
+    "period": "Pricing example",
+    "expiry": null
+  },
+  "working-from-home-expenses": {
+    "reviewed": "2026-12-17",
+    "next": "2027-01-04",
+    "period": "2026/27",
+    "expiry": "2027-04-05"
+  },
+  "making-tax-digital-april-2027": {
+    "reviewed": "2026-12-17",
+    "next": "2027-01-04",
+    "period": "April 2027 intake",
+    "expiry": "2027-04-05"
+  },
+  "directors-loan-account": {
+    "reviewed": "2026-12-17",
+    "next": "2027-01-04",
+    "period": "December 2026 rules",
+    "expiry": null
   }
 } as const;

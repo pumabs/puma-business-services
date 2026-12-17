@@ -2,6 +2,9 @@
 // Keep historical periods intact. Add a new period for a new tax year.
 // Before changing rates, recheck the linked sources, narrative, charts and examples.
 export const rates = {
+  home2026: [[101,26],[51,18],[25,10],[0,0]],
+  mtdApril2027: 30000,
+  smallLoans2026: 10000,
   "2027/28": {
     car:{ electric:500, petrol130:3200, class1A:1500, income:[2000,4000,4500] },
     dividends:{ allowanceGBP:500, bands:[1075,3575,3935] }

@@ -66,6 +66,38 @@ const guides=[
     "tool": "Dividend estimator",
     "slug": "salary-dividends-2027-28",
     "image": "salary-dividends-2027-28"
+  },
+  {
+    "slug": "minimum-day-rate",
+    "topic": "Business basics",
+    "title": "What should a tradesperson charge for a day’s work?",
+    "description": "Allow for quoting, travel and overheads, then see how your target margin changes the price.",
+    "tool": "Day rate planner",
+    "image": "minimum-day-rate"
+  },
+  {
+    "slug": "working-from-home-expenses",
+    "topic": "Business basics",
+    "title": "Working from home in 2026/27. What can you claim?",
+    "description": "Compare the rules for sole traders, employees and directors. Try a month-by-month calculation.",
+    "tool": "Homeworking calculator",
+    "image": "working-from-home-expenses"
+  },
+  {
+    "slug": "making-tax-digital-april-2027",
+    "topic": "Personal tax",
+    "title": "Making Tax Digital. Will you need to join in April 2027?",
+    "description": "Combine your sole trade and property income to check the April 2027 threshold.",
+    "tool": "MTD threshold checker",
+    "image": "making-tax-digital-april-2027"
+  },
+  {
+    "slug": "directors-loan-account",
+    "topic": "Limited companies",
+    "title": "Your director’s loan account. Who owes whom?",
+    "description": "Track a company bill paid personally and two withdrawals to see when a repayment becomes a loan.",
+    "tool": "Director’s loan tracker",
+    "image": "directors-loan-account"
   }
 ];
 

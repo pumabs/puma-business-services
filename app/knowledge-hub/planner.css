@@ -1,0 +1,9 @@
+.newPlanner .entry{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.newPlanner .entry.hours{grid-template-columns:repeat(4,1fr)}
+.newPlanner .entry label{display:block;min-width:0;color:#efe7f4}
+.newPlanner .allow{display:block;color:#e4c8ff;margin-top:-9px;font-size:14px}
+.newPlanner .pivot{padding:12px 0;border-block:1px solid #ffffff40;color:#e6d8ee}
+.newPlanner .debit{color:#ffb1b8}
+.newPlanner .hero .lead h1{font-size:clamp(39px,4.55vw,67px)}
+@media(max-width:620px){.newPlanner .entry{grid-template-columns:1fr}.newPlanner .entry.hours{grid-template-columns:repeat(3,1fr)}.newPlanner .hero .lead h1{font-size:clamp(33px,9.2vw,48px)}.newPlanner section{padding:18px}.newPlanner .entry.hours input[type=number]{font-size:16px;padding:10px 6px}}
+@media(max-width:365px){.newPlanner .entry.hours{grid-template-columns:1fr 1fr}}
