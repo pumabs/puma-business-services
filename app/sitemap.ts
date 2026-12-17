@@ -37,6 +37,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {
   url: `${baseUrl}/knowledge-hub`, changeFrequency: "monthly", priority: 0.8,
 },
+{ url: `${baseUrl}/knowledge-hub/sole-trader-or-limited-company`, changeFrequency: "monthly", priority: 0.7 },
+{ url: `${baseUrl}/knowledge-hub/saving-for-self-assessment`, changeFrequency: "monthly", priority: 0.7 },
+{ url: `${baseUrl}/knowledge-hub/profit-versus-cash`, changeFrequency: "monthly", priority: 0.7 },
 { url: `${baseUrl}/knowledge-hub/electric-company-car-2027`, changeFrequency: "monthly", priority: 0.7 },
 {
   url: `${baseUrl}/updates`,
