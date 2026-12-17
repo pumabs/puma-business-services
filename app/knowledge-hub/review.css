@@ -1,5 +1,12 @@
-.pbsReview{margin:30px 0 8px;padding:24px;background:#eee6f3;border:1px solid #dccfe5;border-radius:16px;color:#24152f}
-.pbsReview dl{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px;margin:20px 0 0}
-.pbsReview dt{font-size:13px;color:#66536f}
-.pbsReview dd{margin:2px 0 0;font-size:15px;font-weight:600;line-height:1.45}
-@media(max-width:580px){.pbsReview dl{grid-template-columns:1fr;gap:14px}}
+.pumaEV details.pbsReview{margin:18px 0 4px;padding:0;background:#f3eef7;border:1px solid #e4daeb;border-radius:10px;color:#34203e;font-size:13px;line-height:1.4}
+.pumaEV .pbsReview summary{display:flex;align-items:center;gap:6px 14px;flex-wrap:wrap;cursor:pointer;padding:10px 14px;min-height:44px;font:600 13px/1.4 var(--font-geist-sans),Arial;list-style:none}
+.pbsReview summary::-webkit-details-marker{display:none}
+.pbsReview summary:before{content:"";width:7px;height:7px;border:solid #693a80;border-width:0 2px 2px 0;transform:rotate(-45deg)}
+.pbsReview[open] summary:before{transform:rotate(45deg)}
+.pbsReview summary:focus-visible{outline:2px solid #693a80;border-radius:9px}
+.pbsReview summary span{margin-left:auto;color:#614e6d;font-weight:400}
+.pbsReview dl{margin:0;padding:8px 14px 12px;border-top:1px solid #e4daeb}
+.pbsReview dl div{display:flex;gap:4px 12px;flex-wrap:wrap;justify-content:space-between;padding:2px 0}
+.pbsReview dt{color:#614e6d}
+.pbsReview dd{margin:0;font-weight:500}
+@media(max-width:540px){.pbsReview summary span{width:100%;padding-left:21px}.pbsReview dl div{display:block;margin:3px 0}}
