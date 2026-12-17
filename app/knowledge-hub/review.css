@@ -1,0 +1,5 @@
+.pbsReview{margin:30px 0 8px;padding:24px;background:#eee6f3;border:1px solid #dccfe5;border-radius:16px;color:#24152f}
+.pbsReview dl{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px;margin:20px 0 0}
+.pbsReview dt{font-size:13px;color:#66536f}
+.pbsReview dd{margin:2px 0 0;font-size:15px;font-weight:600;line-height:1.45}
+@media(max-width:580px){.pbsReview dl{grid-template-columns:1fr;gap:14px}}

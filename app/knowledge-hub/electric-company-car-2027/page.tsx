@@ -1,3 +1,4 @@
+import ReviewPanel from "../ReviewPanel";
 import Link from "next/link";
 import Image from "next/image";
 import Calculator from "./Calculator";
@@ -44,7 +45,7 @@ export default function Guide(){
 <blockquote>Ask for the taxable list price and a complete rental schedule for each option. Compare both with keeping a personal car and claiming eligible business mileage before signing.</blockquote>
 <details id="sources">
 <summary>HMRC guidance and legislation</summary><a href="https://www.gov.uk/government/publications/income-tax-increasing-the-appropriate-percentage-for-company-cars/taxation-of-company-cars-the-appropriate-percentage-for-tax-years-2025-to-2026-2026-to-2027-and-2027-to-2028" target="_blank" rel="noopener">Electric car percentages ↗</a><a href="https://www.gov.uk/guidance/how-to-work-out-the-benefit-of-a-company-car-480-chapter-12" target="_blank" rel="noopener">Car valuation ↗</a><a href="https://www.gov.uk/government/publications/changes-to-reporting-of-benefits-in-kind-from-april-2027" target="_blank" rel="noopener">Payroll changes ↗</a><a href="https://www.legislation.gov.uk/ukpga/1992/4/section/10" target="_blank" rel="noopener">Class 1A rules ↗</a><a href="https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances" target="_blank" rel="noopener">2027/28 tax rates ↗</a></details>
-<p className="note">General UK guidance based on information available on 16 December 2026. Examples are illustrative. Check current rules and your circumstances before acting.</p></article></div>
+<p className="note">Examples are illustrative. Check current rules and your circumstances before acting.</p><ReviewPanel slug="electric-company-car-2027" /></article></div>
 
 <div className="band">
 <div className="wrap flex contact">

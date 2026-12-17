@@ -1,3 +1,4 @@
+import ReviewPanel from "../ReviewPanel";
 import Link from "next/link";
 import { Estimate } from "../BusinessTools";
 import "../guide.css";
@@ -52,7 +53,7 @@ export default function Guide(){
 <blockquote>Bring your latest payslip, dividend records and management accounts to the discussion. Compare both routes before moving money out of the company.</blockquote>
 <details id="sources">
 <summary>Further reading on GOV.UK</summary><a href="https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances" target="_blank" rel="noopener">2027/28 tax rates ↗</a><a href="https://www.gov.uk/running-a-limited-company/taking-money-out-of-a-limited-company" target="_blank" rel="noopener">Paying directors ↗</a><a href="https://www.gov.uk/government/publications/employment-allowance-more-detailed-guidance/single-director-companies-and-employment-allowance-further-employer-guidance" target="_blank" rel="noopener">Employment Allowance ↗</a><a target="_blank" rel="noopener" href="https://www.gov.uk/tax-on-dividends">Dividend allowance and bands ↗</a></details>
-<p className="note">General UK guidance reviewed on 17 December 2026. Figures are illustrative. Check current rules and your own circumstances before acting.</p></article></div>
+<p className="note">Examples are illustrative. Check current rules and your circumstances before acting.</p><ReviewPanel slug="salary-dividends-2027-28" /></article></div>
 <div className="band">
 <div className="wrap evflex contact">
 <div>

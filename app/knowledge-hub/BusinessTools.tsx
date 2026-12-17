@@ -1,4 +1,5 @@
 "use client";
+import {rates} from "./rates";
 import {useState} from "react";
 const dates=[
 ['01 Jan','Company','Corporation Tax payment','For a 31 March 2026 period end, assuming no instalments. Aim for cleared funds by 31 December 2026.'],
@@ -28,10 +29,12 @@ export function Diary(){
  <small>Payment targets allow extra time. Filing deadlines still apply on weekends. Check your HMRC account before relying on any date.</small>
  </section>
 }
+const dividendRates=rates["2027/28"].dividends;
+const allowance=dividendRates.allowanceGBP;
 const tools={
- cis:{heading:"CIS payment checker",question:"What should reach your bank?",intro:"Enter the invoice before VAT and the direct materials cost accepted by the contractor. Choose the rate HMRC confirmed.",fields:["Invoice before VAT (£)","Qualifying materials (£)"],values:["1000","200"],rates:[0,2000,3000],initial:1,caption:"Estimated bank payment",note:"Assumes no VAT charged, no retention and no other exclusions or adjustments. CIS is a payment towards tax and does not reduce sales."},
- expense:{heading:"Expense calculator",question:"What does the purchase really cost?",intro:"Choose the rate of relief that applies to the whole expense. The company pays the supplier in full.",fields:["Allowable expense (£)"],values:["600"],rates:[0,1900,2500],initial:1,caption:"Cost after tax relief",note:"Assumes a fully deductible revenue cost in one period. Ignores VAT, losses, capital allowances and marginal relief. Select 0% to model no immediate saving. This tool does not determine your company’s rate."},
- dividend:{heading:"Dividend estimator",question:"How much should you set aside?",intro:"Enter one dividend and your unused dividend allowance. Choose the rate that applies to all of the taxable amount.",fields:["Gross dividend (£)","Allowance left (£)"],values:["5000","500"],rates:[1075,3575,3935],initial:0,caption:"Dividend after personal tax",note:"For 2027/28. Assumes your Personal Allowance is used up and no band crossing or allowance taper. Excludes company tax on profits. This estimates personal dividend tax only."}
+ cis:{heading:"CIS payment checker",question:"What should reach your bank?",intro:"Enter the invoice before VAT and the direct materials cost accepted by the contractor. Choose the rate HMRC confirmed.",fields:["Invoice before VAT (£)","Qualifying materials (£)"],values:["1000","200"],rates:rates.december2026.cis,initial:1,caption:"Estimated bank payment",note:"Assumes no VAT charged, no retention and no other exclusions or adjustments. CIS is a payment towards tax and does not reduce sales."},
+ expense:{heading:"Expense calculator",question:"What does the purchase really cost?",intro:"Choose the rate of relief that applies to the whole expense. The company pays the supplier in full.",fields:["Allowable expense (£)"],values:["600"],rates:rates.december2026.expense,initial:1,caption:"Cost after tax relief",note:"Assumes a fully deductible revenue cost in one period. Ignores VAT, losses, capital allowances and marginal relief. Select 0% to model no immediate saving. This tool does not determine your company’s rate."},
+ dividend:{heading:"Dividend estimator",question:"How much should you set aside?",intro:"Enter one dividend and your unused dividend allowance. Choose the rate that applies to all of the taxable amount.",fields:["Gross dividend (£)","Allowance left (£)"],values:["5000",String(allowance)],rates:dividendRates.bands,initial:0,caption:"Dividend after personal tax",note:"For 2027/28. Assumes your Personal Allowance is used up and no band crossing or allowance taper. Excludes company tax on profits. This estimates personal dividend tax only."}
 };
 const gbp=new Intl.NumberFormat("en-GB",{style:"currency",currency:"GBP"});
 const money=(pence:number)=>gbp.format(pence/100).replace(/\.00$/,"");
@@ -46,11 +49,11 @@ export function Estimate({kind}:{kind:keyof typeof tools}){
  const error=fields.some(f=>!/^\d+(\.\d{1,2})?$/.test(f)||Number(f)>99999999)
  ? "Use amounts from £0 to £99,999,999 with up to two decimal places."
  :kind==="cis"&&excluded>amount?"Materials cannot exceed the invoice amount."
- :kind==="dividend"&&excluded>50000?"The unused allowance cannot exceed £500.":"";
+ :kind==="dividend"&&excluded>allowance*100?"The unused allowance cannot exceed £"+allowance+".":"";
  return <section id="try">
  <div className="tag">{t.heading}</div><h2>{t.question}</h2><p>{t.intro}</p>
  <div className="fields">{t.fields.map((label,j)=><label key={label}>{label}
- <input type="number" required min="0" step="0.01" max={kind==="dividend"&&j===1?500:99999999} value={fields[j]} onChange={e=>setFields(fields.map((v,k)=>k===j?e.target.value:v))}/></label>)}</div>
+ <input type="number" required min="0" step="0.01" max={kind==="dividend"&&j===1?allowance:99999999} value={fields[j]} onChange={e=>setFields(fields.map((v,k)=>k===j?e.target.value:v))}/></label>)}</div>
  <div className="options" role="group" aria-label="Select rate">{t.rates.map((r,j)=>
  <button type="button" key={r} aria-pressed={index===j} onClick={()=>setIndex(j)}>{r/100}%{kind==="cis"&&!r?" gross":""}</button>)}</div>
  <div className="answer" aria-live="polite">{error?<p>{error}</p>:<>

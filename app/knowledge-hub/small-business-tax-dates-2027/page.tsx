@@ -1,3 +1,4 @@
+import ReviewPanel from "../ReviewPanel";
 import Link from "next/link";
 import { Diary } from "../BusinessTools";
 import "../guide.css";
@@ -53,7 +54,7 @@ export default function Guide(){
 <blockquote>For every deadline, set an earlier reminder to request records and another to approve the figures. Record who will pay and who will check the receipt.</blockquote>
 <details id="sources">
 <summary>Further reading on GOV.UK</summary><a href="https://www.gov.uk/self-assessment-tax-returns/deadlines" target="_blank" rel="noopener">Filing dates ↗</a><a href="https://www.gov.uk/understand-self-assessment-bill/payments-on-account" target="_blank" rel="noopener">Payments on account ↗</a><a href="https://www.gov.uk/employer-reporting-expenses-benefits/deadlines" target="_blank" rel="noopener">Benefits dates ↗</a><a href="https://www.gov.uk/prepare-file-annual-accounts-for-limited-company" target="_blank" rel="noopener">Company deadlines ↗</a><a href="https://www.gov.uk/submit-vat-return" target="_blank" rel="noopener">VAT filing ↗</a><a href="https://www.gov.uk/guidance/prepare-for-mandatory-payrolling-of-benefits-in-kind" target="_blank" rel="noopener">Payroll changes ↗</a><a target="_blank" rel="noopener" href="https://www.gov.uk/pay-corporation-tax">Pay Corporation Tax ↗</a><a target="_blank" rel="noopener" href="https://www.gov.uk/pay-self-assessment-tax-bill">Pay Self Assessment ↗</a><a target="_blank" rel="noopener" href="https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax">Making Tax Digital ↗</a></details>
-<p className="note">General UK guidance reviewed on 17 December 2026. Figures are illustrative. Check current rules and your own circumstances before acting.</p></article></div>
+<p className="note">Examples are illustrative. Check current rules and your circumstances before acting.</p><ReviewPanel slug="small-business-tax-dates-2027" /></article></div>
 <div className="band">
 <div className="wrap evflex contact">
 <div>

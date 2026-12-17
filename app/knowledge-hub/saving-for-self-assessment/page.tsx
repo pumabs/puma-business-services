@@ -1,3 +1,4 @@
+import ReviewPanel from "../ReviewPanel";
 import Link from "next/link";
 import { Planner } from "../Planners";
 import "../guide.css";
@@ -53,7 +54,7 @@ export default function Guide(){
 <blockquote>Open your latest HMRC statement and put each payment date in the diary with its own savings target. Filing early gives you more time to plan.</blockquote>
 <details id="sources">
 <summary>Further reading on GOV.UK</summary><a href="https://www.gov.uk/understand-self-assessment-bill/payments-on-account" target="_blank" rel="noopener">Payments on account ↗</a><a href="https://www.gov.uk/self-assessment-tax-returns/deadlines" target="_blank" rel="noopener">Filing dates ↗</a><a href="https://www.gov.uk/pay-self-assessment-tax-bill">How and when to pay HMRC ↗</a></details>
-<p className="note">General UK guidance based on information available on 17 December 2026. Examples are illustrative. Check current rules and your circumstances before acting.</p></article></div>
+<p className="note">Examples are illustrative. Check current rules and your circumstances before acting.</p><ReviewPanel slug="saving-for-self-assessment" /></article></div>
 
 <div className="band">
 <div className="wrap evflex contact">

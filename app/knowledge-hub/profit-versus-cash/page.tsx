@@ -1,3 +1,4 @@
+import ReviewPanel from "../ReviewPanel";
 import Link from "next/link";
 import { CashSlider } from "../Planners";
 import "../guide.css";
@@ -56,7 +57,7 @@ export default function Guide(){
 <blockquote>Try the exercise with your three largest unpaid invoices. If the bank balance still refuses to make sense, bring the aged receivables, payables and bank statement to your next accounts review.</blockquote>
 <details id="sources">
 <summary>Further reading</summary><a href="https://www.british-business-bank.co.uk/businesses/business-guidance/guidance-articles/finance/how-to-create-a-cash-flow-forecast-in-4-steps" target="_blank" rel="noopener">British Business Bank · Cash forecasting ↗</a><a href="https://www.gov.uk/simpler-income-tax-cash-basis">HMRC · Cash basis ↗</a></details>
-<p className="note">Illustrative example only. Figures exclude VAT, tax and any balances brought forward.</p></article></div>
+<p className="note">Illustrative example only. Figures exclude VAT, tax and any balances brought forward.</p><ReviewPanel slug="profit-versus-cash" /></article></div>
 
 <div className="band">
 <div className="wrap evflex contact">

@@ -1,3 +1,4 @@
+import ReviewPanel from "../ReviewPanel";
 import Link from "next/link";
 import { Planner } from "../Planners";
 import "../guide.css";
@@ -51,7 +52,7 @@ export default function Guide(){
 <blockquote>Before you choose, write down next year’s likely profit, your monthly take-home requirement and the biggest commitment you expect to sign. Puma can model both routes using those same assumptions.</blockquote>
 <details id="sources">
 <summary>Further reading on GOV.UK</summary><a href="https://www.gov.uk/set-up-business" target="_blank" rel="noopener">Business structures ↗</a><a href="https://www.gov.uk/become-sole-trader/register-sole-trader" target="_blank" rel="noopener">Sole trader registration ↗</a><a href="https://www.gov.uk/running-a-limited-company/taking-money-out-of-a-limited-company" target="_blank" rel="noopener">Paying directors ↗</a></details>
-<p className="note">General UK guidance based on information available on 17 December 2026. Examples are illustrative. Check current rules and your circumstances before acting.</p></article></div>
+<p className="note">Examples are illustrative. Check current rules and your circumstances before acting.</p><ReviewPanel slug="sole-trader-or-limited-company" /></article></div>
 
 <div className="band">
 <div className="wrap evflex contact">

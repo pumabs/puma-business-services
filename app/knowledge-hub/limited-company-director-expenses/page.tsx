@@ -1,3 +1,4 @@
+import ReviewPanel from "../ReviewPanel";
 import Link from "next/link";
 import { Estimate } from "../BusinessTools";
 import "../guide.css";
@@ -51,7 +52,7 @@ export default function Guide(){
 <blockquote>Spend ten minutes reviewing the last five card transactions with unclear descriptions. A note made now is usually more useful than a guess at year end.</blockquote>
 <details id="sources">
 <summary>Further reading on GOV.UK</summary><a href="https://www.gov.uk/guidance/company-expenses-you-can-deduct-before-paying-corporation-tax" target="_blank" rel="noopener">Company expenses ↗</a><a href="https://www.gov.uk/expenses-and-benefits-cash-sum-payments/rules-for-business-expenses" target="_blank" rel="noopener">Expense claims ↗</a><a href="https://www.gov.uk/capital-allowances" target="_blank" rel="noopener">Capital allowances ↗</a><a target="_blank" rel="noopener" href="https://www.gov.uk/corporation-tax-rates">Corporation Tax rates ↗</a></details>
-<p className="note">General UK guidance reviewed on 17 December 2026. Figures are illustrative. Check current rules and your own circumstances before acting.</p></article></div>
+<p className="note">Examples are illustrative. Check current rules and your circumstances before acting.</p><ReviewPanel slug="limited-company-director-expenses" /></article></div>
 <div className="band">
 <div className="wrap evflex contact">
 <div>

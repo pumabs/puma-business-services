@@ -1,3 +1,4 @@
+import ReviewPanel from "../ReviewPanel";
 import Link from "next/link";
 import { Estimate } from "../BusinessTools";
 import "../guide.css";
@@ -52,7 +53,7 @@ export default function Guide(){
 <blockquote>For every contractor, keep a monthly folder containing invoices, receipts, statements and payment dates. Ask for a replacement statement if one is missing.</blockquote>
 <details id="sources">
 <summary>Further reading on GOV.UK</summary><a href="https://www.gov.uk/what-you-must-do-as-a-cis-subcontractor/get-paid" target="_blank" rel="noopener">CIS payments ↗</a><a href="https://www.gov.uk/what-you-must-do-as-a-cis-contractor/make-deductions-and-pay-subcontractors" target="_blank" rel="noopener">Contractor deductions ↗</a><a href="https://www.gov.uk/what-you-must-do-as-a-cis-subcontractor/pay-tax-and-claim-back-deductions" target="_blank" rel="noopener">CIS tax credit ↗</a></details>
-<p className="note">General UK guidance reviewed on 17 December 2026. Figures are illustrative. Check current rules and your own circumstances before acting.</p></article></div>
+<p className="note">Examples are illustrative. Check current rules and your circumstances before acting.</p><ReviewPanel slug="cis-deductions-for-subcontractors" /></article></div>
 <div className="band">
 <div className="wrap evflex contact">
 <div>

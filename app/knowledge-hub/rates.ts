@@ -1,0 +1,11 @@
+// Central calculator inputs. Percentages are integer basis points (100 = 1%).
+// Keep historical periods intact. Add a new period for a new tax year.
+// Before changing rates, recheck the linked sources, narrative, charts and examples.
+export const rates = {
+  "2027/28": {
+    car:{ electric:500, petrol130:3200, class1A:1500, income:[2000,4000,4500] },
+    dividends:{ allowanceGBP:500, bands:[1075,3575,3935] }
+  },
+  // The first expense option means no immediate relief. It is not a statutory rate.
+  december2026: { cis:[0,2000,3000], expense:[0,1900,2500] }
+};
